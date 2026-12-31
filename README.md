@@ -1,22 +1,24 @@
 # Hi, I'm Elsa Ngoc Dang 👋
 
-I'm a **Business Analysis student based in Sydney, Australia**, studying a **Bachelor of Information Technology (Business Analysis major)** at **Macquarie University**.
+**Information Technology graduate (Business Analysis major), Macquarie University (2024 - 07/2026), based in Sydney, Australia.**
+
+## About
 
 I work where **product thinking, UX/UI design and AI assisted building** meet. I like taking a messy problem, mapping the people and workflows behind it, designing the experience, and then **vibe coding** it into a working prototype that real users can click through.
 
-My projects usually start with **user flows, page specs and requirements**, move into **UI design and design to code alignment (Figma → React)**, and end as **deployed web apps** that I iterate on quickly with AI pair programming tools such as **Cursor**.
+My projects usually start with **user flows, page specs and requirements**, move into **UI design and design to code alignment (Figma → React)**, and end as **working web apps** that I iterate on quickly with AI pair programming tools such as **Cursor**.
 
-I'm currently growing my skills in **UX research, design systems, business & design analysis, and full stack prototyping**, with a focus on building products that feel thoughtful, friendly and easy to use.
+I'm currently growing my skills in **UX research, design systems, business and design analysis, and full stack prototyping**, with a focus on building products that feel thoughtful, friendly and easy to use.
 
-## 🎯 What I Do
+## What I Do
 
 * **UX/UI Design**: user flows, information architecture, wireframe to UI translation, mobile first and responsive layouts, theming and typography
 * **Design & Business Analysis**: stakeholder requirements, personas, page specifications, KPI and dashboard definitions, gap analysis between design and build
 * **Vibe Coding / AI Assisted Development**: turning specs into working prototypes fast with AI pair programming, while keeping a written change log of what the AI built and why
 * **Rapid Prototyping**: clickable, deployed prototypes for user testing and stakeholder demos
-* **Localisation (i18n)**: multilingual interfaces (English, Bahasa Indonesia, and typography that renders Vietnamese correctly)
+* **Localisation (i18n)**: multilingual interfaces (English, Bahasa Indonesia and Vietnamese)
 
-## 🚀 Areas I'm Interested In
+## Areas I'm Interested In
 
 * Product Design & UX Research
 * Design Systems & UI Theming
@@ -27,105 +29,113 @@ I'm currently growing my skills in **UX research, design systems, business & des
 * EdTech & Learning Experience Design
 * Accessibility & Inclusive Design
 
-## 🛠️ Toolkit
+## Toolkit
 
-### Design & Analysis
+**Design & Analysis:** `Figma` `User Flows` `Personas` `Page Specs` `Wireframing` `Information Architecture` `Requirements Analysis` `KPI Design`
 
-`Figma` `User Flows` `Personas` `Page Specs` `Wireframing` `Information Architecture` `Requirements Analysis` `KPI Design`
+**AI Assisted Building:** `Cursor` `AI Pair Programming` `Prompt Driven Development` `AI Change Logs`
 
-### AI Assisted Building
+**Frontend:** `React` `TypeScript` `JavaScript` `Next.js` `Vite` `Tailwind CSS` `React Router`
 
-`Cursor` `AI Pair Programming` `Prompt Driven Development` `AI Change Logs`
+**Backend & Data:** `Supabase` `PostgreSQL` `Prisma` `Drizzle ORM` `Neon` `Cloudflare R2` `Cloudinary` `Python` `pandas` `NumPy`
 
-### Frontend
+**Deploy & Tools:** `Vercel` `Git` `GitHub` `Capacitor (iOS)` `PWA`
 
-`React` `TypeScript` `JavaScript` `Next.js` `Vite` `Tailwind CSS` `React Router`
+## Personal Projects
 
-### Backend & Data
+### ComicWeb: Comic Reading Platform & CMS
 
-`Supabase` `PostgreSQL` `Prisma` `Neon` `Cloudflare R2` `Cloudinary` `Python` `pandas` `NumPy`
+A comic and manga reading website with a full admin CMS and a soft watercolour visual identity. The owner can manage series and chapters, and change the banner, colours, layout and Vietnamese safe fonts, without touching code.
 
-### Deploy & Tools
+`UI Theming` `Typography` `CMS Design` `Next.js` `Prisma` `PostgreSQL` `Cloudflare R2`
 
-`Vercel` `Git` `GitHub` `Capacitor (iOS)` `PWA`
+[Live site](https://comic-web-jet.vercel.app) · [GitHub](https://github.com/ElsaNgoc/ComicWeb)
 
-## 🌟 Personal Projects
+### Tử Vi Lá Số: AI Birth Chart Reader
 
-### 📚 [ComicWeb: Comic Reading Platform & CMS](https://github.com/ElsaNgoc/ComicWeb)
-
-A **comic / manga reading website** with a full **admin CMS**, designed around a soft **watercolour visual identity**.
-
-Admins can manage series, chapters, tags and page images, and customise the site's look (banner, sidebar content, colour palette, layout and a **Google Fonts picker that supports Vietnamese**) without touching code. Readers get a clean chapter reader, and selected chapters can be **unlocked with a keyword** linked to an affiliate campaign.
-
-`UI Theming` `Typography` `Content Design` `CMS Design` `Next.js` `Prisma` `PostgreSQL` `Cloudflare R2`
-
-🔗 [Live site](https://comic-web-jet.vercel.app)
-
-### 🔮 [Tử Vi Lá Số: AI Birth Chart Reader](https://github.com/ElsaNgoc/tuvilaso)
-
-A web app that turns a **Tử Vi (Vietnamese Purple Star astrology) birth chart** into a personalised four chapter report, written by an AI that may only reason from a classic reference book.
-
-I designed the **content structure and user journey**: a short **context survey tailored to each age group**, advice rewritten for four life stages, a report with a jumpable table of contents, a daily "what to do today" page, and **guest friendly privacy** where nothing is saved unless the user signs in. The interface stays in Vietnamese for its audience.
+A web app that turns a Vietnamese Purple Star astrology chart into a personalised four chapter report, written by an AI that may only reason from a classic reference book. I designed the content structure, the survey for each age group and the guest friendly privacy model.
 
 `Content Design` `Personalisation` `Prompt Design` `Python` `OpenAI` `Gemini` `Turso`
 
-### 💌 [Our Memory: Private Web App for Couples](https://github.com/NgocElsa05/our_memory_web_full_version)
+[GitHub](https://github.com/ElsaNgoc/tuvilaso) · Runs locally
 
-A **private, pastel themed web app for two people** to keep shared memories: photo gallery with calendar and album views, love letters, a shared YouTube playlist, and a "discovery" moodboard for getting to know each other.
+### Our Memory: Private Web App for Couples
 
-Designed **mobile first** (bottom navigation on phones, sidebar on desktop), installable as a **PWA**, and extended with an **iOS home screen widget**.
+A private, mobile first web app where two people keep shared memories: a photo gallery, love letters, a shared YouTube playlist and a discovery moodboard. It installs as a PWA and has home screen widgets.
 
 `Emotional Design` `Mobile First UX` `PWA` `React` `Supabase` `Cloudinary` `Capacitor`
 
-🔗 [Live app](https://our-memory-web-full-version.vercel.app)
+[Live app](https://our--memory.vercel.app) · [GitHub](https://github.com/NgocElsa05/our_memory_web_full_version)
 
-## 🤝 Team Collaborations
+### Slimfit Tracker: Workout & Nutrition App
 
-### ♿ [Reachable: Accessible Journey Planner](https://github.com/NhatNguyen3001/Sym-AI-Hackathon-Reachable)
+A mobile first tracker for workouts, meals, weight and daily habits. It has an auto saving workout logger, a dictionary of 106 Vietnamese foods and three dark themes.
 
-An **AI powered, step free trip planner for Greater Sydney**, built by our team for **Sym AI Open 2026** at Macquarie University. It plans the whole trip, including the walk or roll at each end, checks live station lifts, and explains slopes in plain words such as "Easy slope" or "A bit tiring".
+`Mobile First UX` `Design Systems` `Next.js` `TypeScript` `Drizzle ORM` `Neon` `Clerk`
 
-My focus was the **UX/UI of the web app**: a **map first navigation** with hazard pins, trip choices placed directly on the map, a mobile friendly layout with corner controls and a hidden route key, colour coded train lines with dashed walks and solid rides, and **step by step spoken guidance** once a trip starts.
+[Live app](https://slimfittracker.vercel.app) · [GitHub](https://github.com/ElsaNgoc/slimfit_tracker)
 
-`Accessibility` `Inclusive Design` `Map UX` `Mobile UX` `Voice Guidance` `Next.js` `Hackathon`
+## Team Collaborations
 
-🔗 [Live showcase](https://reachable-five.vercel.app)
+### Reachable: Accessible Journey Planner
 
-### 🎓 [Sinaptik Mentor Portal: UX Prototype](https://github.com/ElsaNgoc/sinaptik_prototype)
+A step free trip planner for Greater Sydney, built for **Sym AI Open 2026** at Macquarie University. It plans the whole trip, including the walk or roll at each end, checks station lifts and explains slopes in plain words.
 
-A **mentor (instructor) portal prototype** built by our team for the EdTech company Sinaptik, designed around the problem of *fragmented collaboration* between learners, mentors and AI grading.
+**My focus:** UX/UI of the web app, including map first navigation with hazard pins, trip choices on the map, the phone layout, train line colours and step by step spoken guidance.
 
-I mapped the **end to end user flows**, wrote the **page specification and Figma alignment review**, defined the **dashboard KPIs**, and built most of the prototype: a triage dashboard, task calendar, learner profiles, AI assisted marking, inbox and chat, with **English / Bahasa Indonesia** switching and a **mobile UI adaptation plan**.
+`Accessibility` `Inclusive Design` `Map UX` `Mobile UX` `Voice Guidance` `Next.js`
 
-`UX Design` `User Flows` `Figma → Code` `Dashboard Design` `i18n` `React` `TypeScript` `Tailwind CSS`
+[Live showcase](https://reachable-five.vercel.app) · [GitHub](https://github.com/NhatNguyen3001/Sym-AI-Hackathon-Reachable)
 
-🔗 [Live prototype](https://sinaptik-prototype.vercel.app)
+### Sinaptik Mentor Portal: UX Prototype
 
-### 📈 [Algothon 2026: Trading Strategy](https://github.com/ElsaNgoc/algothon26-starter-code)
+A mentor portal prototype for the EdTech company Sinaptik, designed to fix fragmented collaboration between learners, mentors and AI grading.
 
-Our team's entry for the **Susquehanna x UNSW FinTech Society Algothon 2026**, an algorithmic trading hackathon.
+**My focus:** user flows, page specification, Figma alignment review, dashboard KPIs and most of the prototype build, with English and Bahasa Indonesia.
 
-I developed the strategy through **AI assisted iteration**, documenting every experiment in an **AI change log**. The final strategy combines a cross sectional ridge regression ensemble with an overlay for one special instrument, and I built a **walk forward validation gate** to stop us shipping strategies that only looked good on the public data.
+`UX Design` `User Flows` `Figma → Code` `Dashboard Design` `i18n` `React` `TypeScript`
 
-`Analytical Thinking` `Experiment Tracking` `Vibe Coding` `Python` `NumPy` `pandas`
+[Live prototype](https://sinaptik-prototype.vercel.app) · [GitHub](https://github.com/ElsaNgoc/sinaptik_prototype)
 
-### 🌱 [Lifechanger Impact AI](https://github.com/NhatNguyen3001/LaTeam--LifeChanger)
+### Algothon 2026: Trading Strategy
 
-A **conversational analytics assistant** for a youth mentoring nonprofit, with inline dashboards and impact reports.
+Team USUK's entry for the **Susquehanna x UNSW FinTech Society Algothon 2026**, an algorithmic trading hackathon.
 
-I refined the **UX/UI** and improved the **report logic** so it surfaces clearer insights.
+**My focus:** developing the strategy through AI assisted iteration, logging every experiment, and building a walk forward validation gate that stops us shipping strategies that only look good on public data.
+
+`Analytical Thinking` `Experiment Tracking` `Python` `NumPy` `pandas`
+
+[GitHub](https://github.com/ElsaNgoc/algothon26-starter-code) · [Backtesting tool we referenced (fork)](https://github.com/ElsaNgoc/algothon-backtester)
+
+### Lifechanger Impact AI
+
+A conversational analytics assistant for a youth mentoring nonprofit, with dashboards inside the chat and impact reports for each audience.
+
+**My focus:** refining the UX/UI and improving the report logic so it surfaces clearer insights.
 
 `UX/UI Design` `Conversational UX` `Dashboard Design`
 
-## 📖 Learning & Coursework
+[GitHub](https://github.com/NhatNguyen3001/LaTeam--LifeChanger)
 
-* [Personal Expense Tracker](https://github.com/ElsaNgoc/personal-expense-tracker): my first IS / Business Analysis project, a simple budgeting web app concept
-* [Practical 2: Neural Networks on MNIST](https://github.com/ElsaNgoc/practical-2): university practical on dataset exploration and a first neural network classifier
+### DataFest 2026: Healthcare Data Exploration
 
-## 📫 Let's Connect
+Early exploratory analysis of hospital encounter and diagnosis data for DataFest 2026.
 
-* LinkedIn: [Ha Bao Ngoc Dang](https://www.linkedin.com/in/ha-bao-ngoc-dang/)
+**My focus:** the first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.
+
+`Exploratory Data Analysis` `Python` `pandas` `Jupyter`
+
+Private team repository
+
+## Achievements
+
+* **Interactive Visualisation Prize**, DataViz 2025
+* **Macquarie x BINUS Exchange**, 2026
+
+## Let's Connect
+
 * Email: [elsa.eira05@gmail.com](mailto:elsa.eira05@gmail.com)
+* LinkedIn: [linkedin.com/in/ha-bao-ngoc-dang](https://linkedin.com/in/ha-bao-ngoc-dang)
 * Sydney, Australia
 
-I'm always happy to chat about **UX/UI design, business analysis, product prototyping and building with AI** ✨
+I'm always happy to chat about **UX/UI design, business analysis, product prototyping and building with AI**.
