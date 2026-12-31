@@ -37,7 +37,7 @@ I'm currently growing my skills in **UX research, design systems, business and d
 
 **Frontend:** `React` `TypeScript` `JavaScript` `Next.js` `Vite` `Tailwind CSS` `React Router`
 
-**Backend & Data:** `Supabase` `PostgreSQL` `Prisma` `Drizzle ORM` `Neon` `Cloudflare R2` `Cloudinary` `Python` `pandas` `NumPy`
+**Backend & Data:** `Supabase` `PostgreSQL` `Prisma` `Drizzle ORM` `Neon` `Cloudflare R2` `Cloudinary` `Python` `pandas` `NumPy` `Power BI`
 
 **Deploy & Tools:** `Vercel` `Git` `GitHub` `Capacitor (iOS)` `PWA`
 
@@ -119,11 +119,11 @@ A conversational analytics assistant for a youth mentoring nonprofit, with dashb
 
 ### DataFest 2026: Healthcare Data Exploration
 
-Early exploratory analysis of hospital encounter and diagnosis data for DataFest 2026.
+A team analysis of why patients with heart disease, cholesterol disease and type 2 diabetes miss their follow-up visits, presented as a Power BI dashboard.
 
-**My focus:** the first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.
+**My focus:** working on the team's Power BI dashboard, and writing the first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.
 
-`Exploratory Data Analysis` `Python` `pandas` `Jupyter`
+`Power BI` `Exploratory Data Analysis` `Python` `pandas` `Jupyter`
 
 Private team repository
 
